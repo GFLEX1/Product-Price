@@ -1,0 +1,97 @@
+body {
+    background-color: hsl(30, 38%, 92%);
+    border-radius: 10px;
+    padding-top: 20%;
+    padding-bottom: 30%;
+    font-size: clamp(1rem, 0.8rem + 1vw, 3rem);
+
+
+}
+
+.over-all {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+}
+
+.cover {
+    padding: 7%;
+}
+
+.paragraph {
+    font-size: 120%;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+
+}
+
+p {
+    color: hsl(228, 12%, 48%);
+
+}
+
+.price {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.button {
+    text-align: center;
+}
+
+button {
+    padding: 10px 80px;
+    border-radius: 10px;
+    border: 0px;
+    background-color: hsl(158, 36%, 37%);
+    color: hsl(0, 0%, 100%);
+    max-width: 100%;
+}
+
+price {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.mobile-img{
+    border-radius: 10px;
+}
+
+.laptop-img{
+    display: none;
+}
+
+.attribution{
+    margin-top: 30px;
+}
+
+@media (min-width:25em) {
+
+    .over-all{display:flex;
+        flex-direction: row;
+    }
+
+    .cover{
+        background-color: white;
+        width: 40%;
+        
+    }
+    .mobile-img{
+        display: none;
+    }
+
+    .laptop-img{
+        display:flex;
+        width: 50%;
+        border-radius: 10px;
+        max-height:800px;
+    }
+
+
+}
